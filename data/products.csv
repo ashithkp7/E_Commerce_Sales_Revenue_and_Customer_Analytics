@@ -1,0 +1,501 @@
+product_id,product_name,category,subcategory,brand,standard_cost,standard_price,launch_date
+PROD0001,Induction Cooktop 544,Home & Kitchen,Appliances,HomeCraft,7033.72,9623.65,2023-05-10
+PROD0002,Face Wash 690,Beauty & Personal Care,Personal Care,CarePlus,729.65,1302.46,2023-01-26
+PROD0003,Smart Cable 925,Electronics,Accessories,Nexora,3951.52,5522.98,2024-06-02
+PROD0004,Stainless Steel Set 171,Home & Kitchen,Cookware,ChefPro,8705.13,11427.39,2022-04-23
+PROD0005,SoundCore Max 407,Electronics,Audio,SonicBeat,11221.1,15952.99,2025-05-26
+PROD0006,SoundCore Max 402,Electronics,Audio,AudioMax,10278.78,17300.76,2022-09-28
+PROD0007,Office Tote 682,Fashion,Bags,StyleBag,2677.68,3960.92,2025-12-26
+PROD0008,Electric Kettle 315,Home & Kitchen,Appliances,NovaHome,7929.02,11602.37,2024-08-30
+PROD0009,Pulse ANC 552,Electronics,Audio,AudioMax,13855.67,20755.38,2024-10-21
+PROD0010,Casual Top 627,Fashion,Womens Clothing,AuraStyle,3357.36,4848.66,2022-04-15
+PROD0011,Ab Roller 417,Sports & Fitness,Fitness Equipment,FitMax,2907.8,4880.49,2023-07-27
+PROD0012,Resistance Band Set 586,Sports & Fitness,Fitness Equipment,PowerCore,9026.15,12419.84,2022-05-15
+PROD0013,PowerDock 689,Electronics,Accessories,NovaTech,1552.43,2186.02,2023-10-28
+PROD0014,Decorative Lamp 251,Home & Kitchen,Home Decor,EverHome,3673.57,6663.76,2025-01-24
+PROD0015,SQL for Analytics 280,Books & Stationery,Books,BookCraft,1462.19,2059.25,2023-02-20
+PROD0016,Smart Cable 355,Electronics,Accessories,Nexora,5316.48,9199.46,2022-04-22
+PROD0017,Daily Shampoo 643,Beauty & Personal Care,Haircare,GlowCare,1698.25,2472.15,2022-05-01
+PROD0018,Decorative Vase 556,Home & Kitchen,Home Decor,EverHome,6491.47,9002.92,2024-05-29
+PROD0019,Premium Curtain Set 869,Home & Kitchen,Home Decor,EverHome,1879.75,2698.23,2025-04-05
+PROD0020,Leather Handbag 550,Fashion,Bags,StyleBag,856.5,1391.06,2025-11-27
+PROD0021,Outdoor Sleeping Bag 653,Sports & Fitness,Outdoor,OutdoorMax,1385.61,2369.82,2024-11-11
+PROD0022,Travel Duffel 319,Fashion,Bags,StyleBag,797.37,1238.63,2023-06-16
+PROD0023,Laptop Backpack 311,Fashion,Bags,ModeCarry,6445.84,10078.25,2023-05-28
+PROD0024,Aloe Vera Gel 106,Beauty & Personal Care,Skincare,PureGlow,1758.63,2842.54,2023-10-28
+PROD0025,Smart Cable 865,Electronics,Accessories,NovaTech,5450.42,7425.95,2023-02-26
+PROD0026,Executive Diary 379,Books & Stationery,Office Supplies,PaperPlus,395.33,710.17,2022-01-27
+PROD0027,Dining Chair Set 269,Home & Kitchen,Furniture,CasaNova,29166.19,38301.24,2024-06-03
+PROD0028,Induction Cooktop 677,Home & Kitchen,Appliances,EverHome,9724.06,17080.49,2025-12-20
+PROD0029,Wall Art Set 286,Home & Kitchen,Home Decor,UrbanHome,501.96,787.76,2024-11-07
+PROD0030,Granite Fry Pan 445,Home & Kitchen,Cookware,EverHome,5942.37,9325.77,2022-05-22
+PROD0031,FastCharge 65W 581,Electronics,Accessories,Voltix,328.96,488.02,2024-06-14
+PROD0032,Dining Chair Set 170,Home & Kitchen,Furniture,HomeCraft,25064.8,35811.79,2025-01-24
+PROD0033,Mixer Grinder 959,Home & Kitchen,Appliances,KitchenPro,1157.77,1978.93,2023-08-08
+PROD0034,PowerBook X 217,Electronics,Laptops,NovaTech,48465.0,80757.26,2024-07-09
+PROD0035,Casual Sneakers 720,Fashion,Footwear,WalkFit,4582.97,6347.4,2022-11-25
+PROD0036,Pulse Pro 210,Electronics,Smartphones,NovaTech,40178.76,52614.51,2024-07-06
+PROD0037,Sports Water Bottle 303,Sports & Fitness,Sports Accessories,GameCore,735.19,1037.17,2023-05-14
+PROD0038,PowerBook X 891,Electronics,Laptops,Nexora,40421.4,57142.44,2023-12-02
+PROD0039,Electric Kettle 645,Home & Kitchen,Appliances,HomeCraft,7347.64,11566.88,2024-04-29
+PROD0040,Storage Cabinet 942,Home & Kitchen,Furniture,UrbanHome,15325.67,23588.47,2024-02-11
+PROD0041,Woody Oud Perfume 256,Beauty & Personal Care,Fragrance,AromaHouse,2707.01,3766.15,2023-07-10
+PROD0042,Storage Cabinet 546,Home & Kitchen,Furniture,CasaNova,25859.21,37680.85,2025-06-04
+PROD0043,Ergo Office Chair 385,Home & Kitchen,Furniture,HomeCraft,24260.82,40028.51,2022-10-15
+PROD0044,Premium Curtain Set 129,Home & Kitchen,Home Decor,EverHome,3182.97,5094.77,2022-04-04
+PROD0045,Premium Grooming Kit 916,Beauty & Personal Care,Personal Care,PureCare,1043.39,1698.44,2024-01-12
+PROD0046,Studio Pro 295,Electronics,Audio,SonicBeat,2819.51,3939.97,2025-06-02
+PROD0047,PowerDock 587,Electronics,Accessories,TechGear,4352.04,6565.26,2022-01-01
+PROD0048,Premium Polo 326,Fashion,Mens Clothing,UrbanEdge,1405.71,2319.81,2025-06-14
+PROD0049,Wooden Bookshelf 643,Home & Kitchen,Furniture,CasaNova,13587.98,17437.81,2022-08-01
+PROD0050,Dining Chair Set 564,Home & Kitchen,Furniture,ComfortLiving,8739.57,14378.49,2022-01-29
+PROD0051,Orbit X5 222,Electronics,Smartphones,NovaTech,48649.04,63287.27,2023-01-29
+PROD0052,UltraBook 15 856,Electronics,Laptops,ByteCore,52729.92,73577.87,2022-09-20
+PROD0053,Hiking Backpack 403,Sports & Fitness,Outdoor,TrailPro,2877.84,4867.21,2023-11-07
+PROD0054,Premium Polo 146,Fashion,Mens Clothing,StyleCore,3308.02,4884.33,2022-09-03
+PROD0055,ProBook 14 993,Electronics,Laptops,NovaTech,19141.27,31103.89,2024-11-01
+PROD0056,Premium Curtain Set 288,Home & Kitchen,Home Decor,EverHome,5877.2,9665.33,2022-01-24
+PROD0057,Laptop Backpack 510,Fashion,Bags,UrbanCarry,4202.17,6155.09,2022-04-21
+PROD0058,Nova One 930,Electronics,Smartphones,NovaTech,31976.36,51584.57,2024-08-25
+PROD0059,EdgeBook 14 882,Electronics,Laptops,Nexora,46349.4,67455.66,2025-09-08
+PROD0060,Scalp Care Oil 553,Beauty & Personal Care,Haircare,GlowCare,605.8,883.91,2024-10-09
+PROD0061,Decorative Vase 735,Home & Kitchen,Home Decor,DecorNest,681.59,884.23,2024-02-10
+PROD0062,Face Cleanser 316,Beauty & Personal Care,Skincare,DermaCare,556.04,977.78,2022-05-30
+PROD0063,EdgeBook 14 176,Electronics,Laptops,ByteCore,28390.83,44087.94,2022-07-31
+PROD0064,Modern Wall Clock 337,Home & Kitchen,Home Decor,DecorNest,1903.27,3094.62,2025-02-06
+PROD0065,PowerDock 339,Electronics,Accessories,Nexora,6772.33,9261.94,2024-10-24
+PROD0066,ProBook 14 657,Electronics,Laptops,NovaTech,29349.42,50232.85,2022-05-20
+PROD0067,Running Shoes 161,Fashion,Footwear,UrbanStep,1392.39,2243.08,2022-08-21
+PROD0068,Ergo Office Chair 579,Home & Kitchen,Furniture,CasaNova,22696.35,31924.48,2023-04-23
+PROD0069,Luxury Fragrance 182,Beauty & Personal Care,Fragrance,AromaHouse,3761.72,4985.27,2022-04-24
+PROD0070,School Backpack 193,Books & Stationery,School Supplies,WriteRight,457.9,649.42,2022-11-10
+PROD0071,X12 Pro 881,Electronics,Smartphones,Zenith,42229.42,64157.47,2024-06-06
+PROD0072,Acrylic Paint Set 699,Books & Stationery,Art & Craft,ColorCraft,1669.22,2264.04,2023-01-14
+PROD0073,Premium Polo 518,Fashion,Mens Clothing,ModeX,1408.18,1999.89,2025-03-14
+PROD0074,Designer Saree 810,Fashion,Womens Clothing,TrendWear,2648.73,3771.0,2025-01-17
+PROD0075,Tennis Racket 190,Sports & Fitness,Sports Accessories,SportX,2092.09,3350.82,2023-10-30
+PROD0076,Sports Water Bottle 990,Sports & Fitness,Sports Accessories,SportX,3588.5,5563.16,2025-11-08
+PROD0077,Ceramic Cookware Set 874,Home & Kitchen,Cookware,ChefPro,4159.68,6383.12,2024-08-21
+PROD0078,Premium Polo 662,Fashion,Mens Clothing,StyleCore,671.44,1089.56,2023-09-19
+PROD0079,Modern Wall Clock 745,Home & Kitchen,Home Decor,CasaNova,3754.9,6206.06,2023-12-20
+PROD0080,EdgeBook 14 114,Electronics,Laptops,Zenith,45545.12,79702.63,2024-04-06
+PROD0081,X12 Ultra 763,Electronics,Smartphones,Orbit,45918.58,69089.31,2024-05-30
+PROD0082,Pulse ANC 954,Electronics,Audio,PulseSound,10044.63,15251.24,2024-10-02
+PROD0083,Tennis Racket 295,Sports & Fitness,Sports Accessories,ActiveGear,6163.53,9242.12,2023-12-07
+PROD0084,Granite Fry Pan 891,Home & Kitchen,Cookware,CookMaster,6227.22,9648.07,2023-09-23
+PROD0085,Classic Eau De Toilette 843,Beauty & Personal Care,Fragrance,AromaLux,1876.32,2739.17,2022-02-26
+PROD0086,Tennis Racket 651,Sports & Fitness,Sports Accessories,ActiveGear,3131.12,4998.11,2024-05-29
+PROD0087,Leather Handbag 990,Fashion,Bags,ModeCarry,1896.48,2669.5,2024-03-23
+PROD0088,Wireless Charger 144,Electronics,Accessories,TechGear,2230.85,3386.31,2024-01-08
+PROD0089,Sports Water Bottle 911,Sports & Fitness,Sports Accessories,GameCore,6407.33,8261.25,2022-12-01
+PROD0090,PowerBank Pro 614,Electronics,Accessories,Nexora,6053.09,9663.93,2022-04-26
+PROD0091,X12 Ultra 638,Electronics,Smartphones,Orbit,41060.14,74178.71,2022-09-14
+PROD0092,Pressure Cooker 176,Home & Kitchen,Cookware,EverHome,4682.55,6058.29,2023-10-25
+PROD0093,Comfort Sandals 182,Fashion,Footwear,SoleX,6431.91,8621.42,2024-02-02
+PROD0094,LED Table Lamp 835,Home & Kitchen,Home Decor,DecorNest,5899.23,8908.16,2025-10-19
+PROD0095,Mixer Grinder 746,Home & Kitchen,Appliances,HomeCraft,10833.08,17583.39,2024-01-22
+PROD0096,FlexBook Pro 200,Electronics,Laptops,Nexora,70074.14,98433.27,2022-12-26
+PROD0097,Nova One 810,Electronics,Smartphones,Orbit,19185.38,34465.3,2022-05-05
+PROD0098,Outdoor Sleeping Bag 467,Sports & Fitness,Outdoor,TrailPro,4301.6,7372.3,2025-05-24
+PROD0099,Body Wash 279,Beauty & Personal Care,Personal Care,PureCare,493.71,658.02,2024-07-24
+PROD0100,Ceramic Cookware Set 246,Home & Kitchen,Cookware,EverHome,2369.2,3400.51,2025-04-11
+PROD0101,LED Table Lamp 109,Home & Kitchen,Home Decor,DecorNest,5925.83,9019.41,2022-10-15
+PROD0102,Eau De Parfum 552,Beauty & Personal Care,Fragrance,ScentAura,5898.08,7589.27,2022-07-24
+PROD0103,Dining Chair Set 356,Home & Kitchen,Furniture,CasaNova,13744.64,22187.1,2023-11-12
+PROD0104,Electric Trimmer 342,Beauty & Personal Care,Personal Care,WellCare,1525.68,2411.91,2024-10-09
+PROD0105,AirBeat Pro 949,Electronics,Audio,PulseSound,12421.75,20259.55,2023-08-28
+PROD0106,Premium Polo 894,Fashion,Mens Clothing,ModeX,2823.92,4094.87,2024-11-14
+PROD0107,Dining Chair Set 294,Home & Kitchen,Furniture,HomeCraft,20525.35,29077.43,2025-04-02
+PROD0108,Daily Shampoo 761,Beauty & Personal Care,Haircare,HairGlow,212.59,290.67,2022-02-13
+PROD0109,OTG Oven 234,Home & Kitchen,Appliances,NovaHome,2235.55,3618.13,2023-12-17
+PROD0110,Travel Backpack 235,Fashion,Bags,StyleBag,7173.81,9544.9,2023-06-11
+PROD0111,BassMax 500 363,Electronics,Audio,PulseSound,21135.65,27550.4,2024-12-16
+PROD0112,Eau De Parfum 579,Beauty & Personal Care,Fragrance,EssencePro,4496.92,7721.7,2024-06-14
+PROD0113,EdgeBook 14 474,Electronics,Laptops,NovaTech,24430.12,38127.26,2024-04-03
+PROD0114,Pulse ANC 477,Electronics,Audio,SonicBeat,14568.83,20675.61,2024-04-10
+PROD0115,Laptop Backpack 791,Fashion,Bags,TrendPack,1772.28,3188.95,2024-08-23
+PROD0116,Writing Kit 164,Books & Stationery,School Supplies,StudyPro,1067.25,1624.97,2024-01-09
+PROD0117,Camping Tent 243,Sports & Fitness,Outdoor,WildGear,989.15,1770.9,2024-10-04
+PROD0118,Modern Wall Clock 340,Home & Kitchen,Home Decor,CasaNova,5176.44,8906.42,2024-04-26
+PROD0119,PowerDock 860,Electronics,Accessories,Voltix,4757.39,7055.89,2023-10-16
+PROD0120,Non-Stick Cookware Set 953,Home & Kitchen,Cookware,EverHome,4043.93,6280.69,2023-07-02
+PROD0121,SoundCore Max 479,Electronics,Audio,SonicBeat,5017.46,7692.19,2023-01-04
+PROD0122,Premium Kurti 802,Fashion,Womens Clothing,TrendWear,2235.01,2950.94,2025-07-29
+PROD0123,Color Pencil Set 382,Books & Stationery,School Supplies,EduMax,321.16,555.54,2024-09-17
+PROD0124,LED Table Lamp 317,Home & Kitchen,Home Decor,CasaNova,4484.59,6524.53,2025-12-24
+PROD0125,Premium Polo 349,Fashion,Mens Clothing,UrbanEdge,3618.25,4949.69,2022-11-20
+PROD0126,Sports Jacket 312,Sports & Fitness,Sportswear,ActiveWear,2745.41,3725.11,2024-09-07
+PROD0127,Floral Dress 907,Fashion,Womens Clothing,TrendWear,3504.02,6363.4,2024-11-30
+PROD0128,Ceramic Cookware Set 356,Home & Kitchen,Cookware,HomeCraft,5605.18,9743.35,2024-06-07
+PROD0129,X12 Pro 466,Electronics,Smartphones,NovaTech,40122.85,66349.0,2025-10-30
+PROD0130,Casual Sneakers 371,Fashion,Footwear,StepPro,855.57,1187.31,2025-11-23
+PROD0131,Casual Linen Shirt 559,Fashion,Mens Clothing,UrbanEdge,2672.9,4001.08,2024-12-20
+PROD0132,Nova Max 729,Electronics,Smartphones,Orbit,13010.21,17818.73,2024-12-12
+PROD0133,SoundCore Max 131,Electronics,Audio,AudioMax,2134.66,3233.52,2023-04-25
+PROD0134,Artist Brush Set 210,Books & Stationery,Art & Craft,ArtNest,1919.18,2527.8,2022-11-12
+PROD0135,Premium Polo 722,Fashion,Mens Clothing,UrbanEdge,676.01,1167.5,2022-06-29
+PROD0136,Studio Pro 643,Electronics,Audio,AudioMax,6599.2,9904.59,2024-07-25
+PROD0137,Travel Duffel 217,Fashion,Bags,UrbanCarry,7212.0,10307.12,2022-05-23
+PROD0138,Designer Saree 333,Fashion,Womens Clothing,StyleCore,2404.82,3248.41,2024-09-05
+PROD0139,Personal Grooming Set 197,Beauty & Personal Care,Personal Care,WellCare,1251.71,2012.78,2025-04-11
+PROD0140,Geometry Box 803,Books & Stationery,School Supplies,WriteRight,1309.09,2315.16,2023-08-17
+PROD0141,Zenith S1 198,Electronics,Smartphones,Nexora,40302.84,63398.28,2023-05-26
+PROD0142,Sports Jacket 675,Sports & Fitness,Sportswear,ActiveWear,2527.21,3589.26,2023-04-25
+PROD0143,PowerDock 868,Electronics,Accessories,Voltix,3348.73,4402.49,2022-10-20
+PROD0144,Induction Cooktop 419,Home & Kitchen,Appliances,NovaHome,6667.83,9763.69,2022-02-17
+PROD0145,PowerBook X 593,Electronics,Laptops,ByteCore,28849.16,50182.04,2024-03-07
+PROD0146,SoundWave X 687,Electronics,Audio,SonicBeat,5154.23,7945.53,2024-11-10
+PROD0147,Adjustable Dumbbell 284,Sports & Fitness,Fitness Equipment,ProFit,4227.92,5828.77,2025-01-31
+PROD0148,Running Shoes 285,Fashion,Footwear,WalkFit,5979.24,8789.72,2025-05-05
+PROD0149,Travel Backpack 858,Fashion,Bags,UrbanCarry,4334.68,7781.48,2024-06-17
+PROD0150,Document Folder 564,Books & Stationery,Office Supplies,PaperPlus,366.62,577.25,2024-09-16
+PROD0151,Ergo Office Chair 259,Home & Kitchen,Furniture,UrbanHome,6651.95,9611.22,2023-06-05
+PROD0152,Edge Pro 777,Electronics,Smartphones,Zenith,29351.21,42560.96,2022-10-10
+PROD0153,Cricket Bat 873,Sports & Fitness,Sports Accessories,ProFit,3316.73,5269.76,2022-12-29
+PROD0154,Cotton Casual Shirt 794,Fashion,Mens Clothing,TrendWear,2127.08,3169.1,2022-07-13
+PROD0155,Casual Sneakers 504,Fashion,Footwear,StepPro,5544.61,9855.34,2022-08-13
+PROD0156,Executive Diary 885,Books & Stationery,Office Supplies,DeskMate,177.84,292.13,2022-03-12
+PROD0157,Running Shoes 609,Fashion,Footwear,StepPro,4515.0,7647.23,2022-09-04
+PROD0158,Smart Cable 672,Electronics,Accessories,TechGear,6165.47,8383.54,2022-07-08
+PROD0159,Ab Roller 143,Sports & Fitness,Fitness Equipment,ActiveGear,5905.81,9006.28,2024-06-29
+PROD0160,Zenith S1 687,Electronics,Smartphones,Zenith,28786.98,41287.49,2022-04-18
+PROD0161,Pulse ANC 121,Electronics,Audio,SonicBeat,17118.02,29036.69,2023-07-01
+PROD0162,Modern Wall Clock 547,Home & Kitchen,Home Decor,DecorNest,5145.53,8491.5,2025-08-01
+PROD0163,Casual Sling Bag 991,Fashion,Bags,UrbanCarry,2555.16,4068.16,2022-02-06
+PROD0164,Running Shoes 622,Fashion,Footwear,UrbanStep,4428.06,6588.99,2025-04-18
+PROD0165,Casual Top 844,Fashion,Womens Clothing,TrendWear,4702.42,6732.63,2023-06-27
+PROD0166,Premium Kurti 249,Fashion,Womens Clothing,UrbanMuse,1320.32,2238.2,2024-01-26
+PROD0167,UltraBook 15 891,Electronics,Laptops,Nexora,56815.45,86515.39,2025-06-08
+PROD0168,LED Table Lamp 423,Home & Kitchen,Home Decor,DecorNest,998.07,1764.29,2023-08-11
+PROD0169,Premium Grooming Kit 705,Beauty & Personal Care,Personal Care,DailyFresh,350.54,525.8,2023-02-27
+PROD0170,Luxury Fragrance 138,Beauty & Personal Care,Fragrance,AromaHouse,686.94,926.68,2023-03-16
+PROD0171,Induction Cooktop 708,Home & Kitchen,Appliances,HomeCraft,8806.64,13416.09,2024-05-24
+PROD0172,Induction Cooktop 767,Home & Kitchen,Appliances,EverHome,4082.28,5923.63,2024-09-21
+PROD0173,Compression Tights 205,Sports & Fitness,Sportswear,ActiveWear,3683.52,4960.32,2023-12-10
+PROD0174,X12 Pro 353,Electronics,Smartphones,NovaTech,47449.96,60995.41,2025-05-27
+PROD0175,CoreBook X 389,Electronics,Laptops,Zenith,47231.76,64867.49,2025-12-02
+PROD0176,X12 Ultra 437,Electronics,Smartphones,Zenith,14927.46,21142.89,2023-03-18
+PROD0177,Comfort Sandals 972,Fashion,Footwear,WalkFit,5162.11,6806.05,2024-01-16
+PROD0178,ProBook 14 696,Electronics,Laptops,Zenith,68267.49,89725.09,2022-01-11
+PROD0179,Premium Body Mist 709,Beauty & Personal Care,Fragrance,AromaHouse,3312.27,5816.26,2025-01-09
+PROD0180,Acrylic Paint Set 786,Books & Stationery,Art & Craft,ColorCraft,2732.52,3558.73,2022-03-19
+PROD0181,Regular Fit Trousers 470,Fashion,Mens Clothing,ModeX,361.47,582.04,2022-01-02
+PROD0182,Stainless Steel Set 296,Home & Kitchen,Cookware,ChefPro,1941.1,3337.28,2022-08-06
+PROD0183,Air Fryer 619,Home & Kitchen,Appliances,NovaHome,14556.27,19615.56,2023-10-16
+PROD0184,Machine Learning Fundamentals 234,Books & Stationery,Books,LearnWell,933.14,1593.8,2024-05-21
+PROD0185,Training Jersey 548,Sports & Fitness,Sportswear,FitStyle,469.2,740.31,2023-12-23
+PROD0186,EdgeBook 14 391,Electronics,Laptops,NovaTech,71358.88,97715.2,2023-09-07
+PROD0187,CoreBook X 928,Electronics,Laptops,ByteCore,76241.1,100593.32,2023-04-21
+PROD0188,Premium Pen Set 684,Books & Stationery,Office Supplies,DeskMate,969.99,1478.22,2023-04-26
+PROD0189,Studio Pro 640,Electronics,Audio,AudioMax,7888.16,13431.83,2024-04-26
+PROD0190,Granite Fry Pan 153,Home & Kitchen,Cookware,HomeCraft,5994.26,7981.21,2024-10-30
+PROD0191,Premium Polo 185,Fashion,Mens Clothing,UrbanEdge,2410.55,3934.03,2025-03-30
+PROD0192,Premium Kurti 327,Fashion,Womens Clothing,StyleCore,4390.36,5826.9,2023-11-08
+PROD0193,Classic Oxford Shirt 505,Fashion,Mens Clothing,ModeX,1667.09,2759.03,2024-02-11
+PROD0194,SQL for Analytics 128,Books & Stationery,Books,LearnWell,553.91,967.04,2023-09-15
+PROD0195,BassMax 500 139,Electronics,Audio,Nexora Audio,7168.46,9676.06,2023-04-08
+PROD0196,Stainless Steel Set 730,Home & Kitchen,Cookware,EverHome,487.99,858.81,2024-06-08
+PROD0197,BassMax 500 661,Electronics,Audio,Nexora Audio,19525.74,28296.44,2023-11-27
+PROD0198,Type-C Hub 343,Electronics,Accessories,Nexora,1807.02,3221.17,2024-07-10
+PROD0199,Modern Wall Clock 213,Home & Kitchen,Home Decor,EverHome,5596.22,8415.87,2023-12-01
+PROD0200,Ab Roller 247,Sports & Fitness,Fitness Equipment,FitMax,3401.11,6179.8,2025-12-05
+PROD0201,Sports Shoes 526,Fashion,Footwear,UrbanStep,1718.42,2442.02,2023-04-26
+PROD0202,Sports Shoes 657,Fashion,Footwear,StepPro,4211.62,5418.15,2025-10-06
+PROD0203,Aloe Vera Gel 144,Beauty & Personal Care,Skincare,PureGlow,1549.8,1998.09,2022-05-19
+PROD0204,Student Notebook Set 907,Books & Stationery,School Supplies,EduMax,158.72,262.14,2023-10-15
+PROD0205,Mixer Grinder 145,Home & Kitchen,Appliances,NovaHome,6139.92,9779.03,2025-06-21
+PROD0206,Premium Pen Set 590,Books & Stationery,Office Supplies,PaperPlus,725.17,984.43,2022-11-09
+PROD0207,X12 Pro 400,Electronics,Smartphones,Orbit,20570.43,28103.41,2023-08-23
+PROD0208,Pulse Pro 627,Electronics,Smartphones,Zenith,30154.14,40884.56,2025-10-15
+PROD0209,Modern Wall Clock 871,Home & Kitchen,Home Decor,DecorNest,4048.88,6574.93,2023-06-24
+PROD0210,Pulse Pro 227,Electronics,Smartphones,Zenith,43555.62,66957.26,2023-10-25
+PROD0211,Face Wash 447,Beauty & Personal Care,Personal Care,WellCare,3883.55,5847.6,2024-12-08
+PROD0212,Oral Care Kit 373,Beauty & Personal Care,Personal Care,DailyFresh,3476.16,4846.66,2022-02-22
+PROD0213,Exercise Bench 942,Sports & Fitness,Fitness Equipment,ActiveGear,2481.94,4018.9,2023-02-04
+PROD0214,Premium Polo 776,Fashion,Mens Clothing,UrbanEdge,1194.43,1830.38,2025-08-25
+PROD0215,Artist Brush Set 554,Books & Stationery,Art & Craft,CreativeKit,1038.32,1855.0,2023-05-29
+PROD0216,Classic Eau De Toilette 754,Beauty & Personal Care,Fragrance,AromaHouse,6029.09,7850.2,2022-02-21
+PROD0217,Electric Kettle 625,Home & Kitchen,Appliances,EverHome,14355.36,20325.76,2022-02-05
+PROD0218,Exercise Bench 794,Sports & Fitness,Fitness Equipment,FitMax,8780.51,15735.58,2023-09-24
+PROD0219,Ab Roller 475,Sports & Fitness,Fitness Equipment,FitMax,5810.42,7561.94,2023-01-15
+PROD0220,Edge Pro 479,Electronics,Smartphones,NovaTech,28426.09,39180.87,2023-07-03
+PROD0221,Stainless Steel Set 421,Home & Kitchen,Cookware,ChefPro,4904.89,8075.08,2023-05-04
+PROD0222,Advanced Excel Guide 290,Books & Stationery,Books,InsightPress,877.26,1372.85,2024-12-21
+PROD0223,Pulse Pro 820,Electronics,Smartphones,Zenith,34289.25,44007.75,2022-12-09
+PROD0224,Premium Body Mist 225,Beauty & Personal Care,Fragrance,AromaHouse,860.73,1517.96,2024-01-01
+PROD0225,ProBook 14 929,Electronics,Laptops,NovaTech,68024.92,91373.63,2022-11-06
+PROD0226,Writing Kit 166,Books & Stationery,School Supplies,WriteRight,875.83,1419.99,2022-02-28
+PROD0227,SoundCore Max 826,Electronics,Audio,Nexora Audio,19457.15,27928.75,2024-07-03
+PROD0228,Running Shoes 305,Fashion,Footwear,UrbanStep,4875.62,8066.21,2025-02-22
+PROD0229,Premium Curtain Set 667,Home & Kitchen,Home Decor,CasaNova,3847.11,5851.09,2023-08-23
+PROD0230,Premium Notebook 416,Books & Stationery,Office Supplies,OfficePro,469.99,657.42,2023-02-28
+PROD0231,Canvas Painting Set 943,Books & Stationery,Art & Craft,ArtNest,1700.74,2938.27,2024-05-27
+PROD0232,Camping Chair 577,Sports & Fitness,Outdoor,TrailPro,7904.4,12561.85,2023-10-25
+PROD0233,Stainless Steel Set 614,Home & Kitchen,Cookware,HomeCraft,6190.18,10999.98,2024-08-15
+PROD0234,Yoga Mat Pro 268,Sports & Fitness,Fitness Equipment,FitMax,2798.61,3658.36,2022-10-17
+PROD0235,EdgeBook 14 390,Electronics,Laptops,Zenith,64491.2,106134.03,2023-12-23
+PROD0236,Woody Oud Perfume 410,Beauty & Personal Care,Fragrance,ScentAura,2919.28,5108.21,2023-11-17
+PROD0237,UltraBook 15 774,Electronics,Laptops,ByteCore,65295.44,86203.13,2022-05-03
+PROD0238,School Backpack 183,Books & Stationery,School Supplies,EduMax,145.86,209.11,2022-06-20
+PROD0239,Wooden Bookshelf 526,Home & Kitchen,Furniture,HomeCraft,16130.03,28960.55,2025-10-03
+PROD0240,Storage Cabinet 350,Home & Kitchen,Furniture,ComfortLiving,26035.57,36796.9,2024-09-13
+PROD0241,Camping Tent 805,Sports & Fitness,Outdoor,WildGear,1314.28,2018.52,2024-05-28
+PROD0242,PowerBank Pro 448,Electronics,Accessories,NovaTech,3846.17,6184.6,2024-10-06
+PROD0243,Pulse ANC 233,Electronics,Audio,PulseSound,15493.86,23178.95,2023-07-11
+PROD0244,Mixer Grinder 577,Home & Kitchen,Appliances,NovaHome,2861.44,4379.26,2022-08-02
+PROD0245,Non-Stick Cookware Set 397,Home & Kitchen,Cookware,CookMaster,8527.08,11388.31,2024-06-03
+PROD0246,Decorative Lamp 933,Home & Kitchen,Home Decor,UrbanHome,2373.74,3476.13,2024-12-17
+PROD0247,BassMax 500 610,Electronics,Audio,Nexora Audio,19645.51,29885.13,2023-08-14
+PROD0248,School Backpack 192,Books & Stationery,School Supplies,LearnKit,1578.06,2368.56,2022-12-13
+PROD0249,EdgeBook 14 461,Electronics,Laptops,ByteCore,21133.32,34379.23,2023-05-14
+PROD0250,Smart Cable 108,Electronics,Accessories,Voltix,5528.87,8517.57,2022-11-16
+PROD0251,Storage Cabinet 474,Home & Kitchen,Furniture,ComfortLiving,2752.76,4900.18,2022-03-18
+PROD0252,Sports Jacket 395,Sports & Fitness,Sportswear,SportX,602.32,904.42,2024-12-15
+PROD0253,Geometry Box 199,Books & Stationery,School Supplies,EduMax,766.07,1045.37,2023-07-31
+PROD0254,Geometry Box 303,Books & Stationery,School Supplies,WriteRight,992.97,1545.91,2024-07-11
+PROD0255,Data Science with Python 240,Books & Stationery,Books,InsightPress,1363.69,1855.58,2023-12-25
+PROD0256,Smart Cable 627,Electronics,Accessories,TechGear,1265.45,1655.88,2025-01-21
+PROD0257,Walking Shoes 731,Fashion,Footwear,UrbanStep,4688.01,7575.67,2022-01-13
+PROD0258,Travel Hammock 676,Sports & Fitness,Outdoor,WildGear,4496.87,6096.44,2022-10-06
+PROD0259,SoundCore Max 212,Electronics,Audio,PulseSound,20135.53,29427.09,2023-07-26
+PROD0260,Premium Polo 771,Fashion,Mens Clothing,ModeX,2930.88,4023.07,2023-06-28
+PROD0261,Ceramic Cookware Set 591,Home & Kitchen,Cookware,CookMaster,1882.39,2709.74,2022-06-21
+PROD0262,Personal Grooming Set 348,Beauty & Personal Care,Personal Care,PureCare,294.26,383.11,2022-09-08
+PROD0263,X12 Pro 551,Electronics,Smartphones,NovaTech,20697.11,35390.01,2024-04-01
+PROD0264,Straight Fit Jeans 893,Fashion,Womens Clothing,StyleCore,2971.97,4513.46,2022-09-08
+PROD0265,Nova Max 674,Electronics,Smartphones,NovaTech,25373.29,36128.22,2023-12-20
+PROD0266,Cricket Bat 570,Sports & Fitness,Sports Accessories,ProFit,5751.42,9147.6,2023-10-05
+PROD0267,Study Planner 595,Books & Stationery,School Supplies,WriteRight,340.62,561.43,2024-11-13
+PROD0268,Classic Eau De Toilette 889,Beauty & Personal Care,Fragrance,ScentAura,1594.31,2667.53,2022-11-17
+PROD0269,Face Wash 457,Beauty & Personal Care,Personal Care,DailyFresh,2639.65,3450.83,2023-10-25
+PROD0270,AirBeat Pro 687,Electronics,Audio,PulseSound,13246.09,20783.73,2023-04-11
+PROD0271,Decorative Lamp 397,Home & Kitchen,Home Decor,DecorNest,544.99,708.04,2022-12-31
+PROD0272,Casual Linen Shirt 771,Fashion,Mens Clothing,TrendWear,1091.95,1654.0,2022-05-02
+PROD0273,EdgeBook 14 812,Electronics,Laptops,Zenith,31313.06,54445.93,2025-08-18
+PROD0274,Anti-Hairfall Shampoo 785,Beauty & Personal Care,Haircare,SilkCare,1373.5,2281.92,2023-05-03
+PROD0275,ProBook 14 523,Electronics,Laptops,Nexora,39338.99,59726.43,2024-08-11
+PROD0276,Ceramic Cookware Set 261,Home & Kitchen,Cookware,CookMaster,4098.69,5357.36,2023-03-27
+PROD0277,Travel Duffel 304,Fashion,Bags,ModeCarry,5663.49,9192.98,2025-11-24
+PROD0278,Ergo Office Chair 767,Home & Kitchen,Furniture,UrbanHome,18249.76,27113.6,2024-03-25
+PROD0279,Casual Linen Shirt 957,Fashion,Mens Clothing,StyleCore,983.16,1291.05,2024-08-22
+PROD0280,Body Wash 866,Beauty & Personal Care,Personal Care,WellCare,4410.35,5780.36,2025-08-13
+PROD0281,Electric Kettle 681,Home & Kitchen,Appliances,HomeCraft,11961.23,15665.4,2024-05-19
+PROD0282,Pulse ANC 756,Electronics,Audio,PulseSound,11270.62,16984.06,2025-07-29
+PROD0283,Casual Top 297,Fashion,Womens Clothing,StyleCore,3616.36,5776.41,2024-06-04
+PROD0284,Personal Grooming Set 290,Beauty & Personal Care,Personal Care,DailyFresh,176.77,281.69,2025-03-31
+PROD0285,Casual Sneakers 725,Fashion,Footwear,UrbanStep,6551.36,8662.16,2023-06-06
+PROD0286,Laptop Backpack 510,Fashion,Bags,TrendPack,4856.39,8196.44,2024-08-08
+PROD0287,Nourishing Conditioner 354,Beauty & Personal Care,Haircare,GlowCare,137.67,215.71,2023-09-04
+PROD0288,Type-C Hub 409,Electronics,Accessories,Voltix,4056.39,5949.87,2023-06-26
+PROD0289,Comfort Sandals 341,Fashion,Footwear,WalkFit,737.51,1277.76,2025-12-04
+PROD0290,Storage Cabinet 802,Home & Kitchen,Furniture,HomeCraft,18221.07,24105.86,2023-03-14
+PROD0291,SoundCore Max 402,Electronics,Audio,SonicBeat,7194.52,11975.0,2023-10-06
+PROD0292,UltraBook 15 565,Electronics,Laptops,NovaTech,67068.17,97296.14,2024-10-18
+PROD0293,Office Tote 921,Fashion,Bags,ModeCarry,4884.16,8137.09,2023-11-07
+PROD0294,Sports Jacket 557,Sports & Fitness,Sportswear,ActiveWear,2156.05,3404.95,2023-01-21
+PROD0295,Induction Cooktop 617,Home & Kitchen,Appliances,HomeCraft,4209.41,6250.68,2023-04-09
+PROD0296,EdgeBook 14 552,Electronics,Laptops,Zenith,24165.38,40461.6,2023-05-29
+PROD0297,Training Gloves 556,Sports & Fitness,Sports Accessories,SportX,5328.74,8144.31,2025-03-16
+PROD0298,Oral Care Kit 159,Beauty & Personal Care,Personal Care,WellCare,2425.01,3441.02,2023-02-11
+PROD0299,Pulse ANC 360,Electronics,Audio,SonicBeat,17871.64,24768.92,2025-09-20
+PROD0300,Zenith S1 452,Electronics,Smartphones,Nexora,40822.17,60525.02,2025-10-31
+PROD0301,Edge Pro 132,Electronics,Smartphones,Nexora,19906.91,33660.9,2025-12-05
+PROD0302,Granite Fry Pan 491,Home & Kitchen,Cookware,EverHome,4431.4,5823.62,2023-03-30
+PROD0303,Electric Trimmer 799,Beauty & Personal Care,Personal Care,WellCare,4350.68,5792.04,2025-03-03
+PROD0304,Premium Kurti 282,Fashion,Womens Clothing,TrendWear,4453.51,6954.22,2022-12-10
+PROD0305,ProBook 14 874,Electronics,Laptops,ByteCore,19824.52,32046.18,2023-04-23
+PROD0306,Travel Backpack 353,Fashion,Bags,ModeCarry,3395.29,5797.19,2025-01-06
+PROD0307,Non-Stick Cookware Set 928,Home & Kitchen,Cookware,CookMaster,5665.74,8194.21,2023-02-04
+PROD0308,Slim Fit Jeans 168,Fashion,Mens Clothing,StyleCore,532.09,954.04,2025-05-05
+PROD0309,X12 Pro 511,Electronics,Smartphones,NovaTech,29347.26,43532.58,2022-04-24
+PROD0310,Regular Fit Trousers 396,Fashion,Mens Clothing,StyleCore,1182.03,1553.73,2025-05-14
+PROD0311,Casual Sneakers 409,Fashion,Footwear,WalkFit,6873.26,8849.2,2025-10-24
+PROD0312,CoreBook X 381,Electronics,Laptops,NovaTech,27259.06,35486.19,2023-04-20
+PROD0313,Ceramic Cookware Set 607,Home & Kitchen,Cookware,EverHome,833.77,1325.1,2024-08-08
+PROD0314,Travel Duffel 526,Fashion,Bags,TrendPack,3215.56,5194.98,2022-07-08
+PROD0315,Executive Diary 969,Books & Stationery,Office Supplies,PaperPlus,310.46,415.48,2023-09-07
+PROD0316,Anti-Hairfall Shampoo 675,Beauty & Personal Care,Haircare,GlowCare,742.12,1149.16,2024-06-03
+PROD0317,Floral Dress 361,Fashion,Womens Clothing,StyleCore,1328.56,1901.36,2025-12-12
+PROD0318,Modern Wall Clock 648,Home & Kitchen,Home Decor,DecorNest,4351.72,7328.47,2024-07-26
+PROD0319,SoundCore Max 719,Electronics,Audio,AudioMax,14029.89,18683.28,2024-07-04
+PROD0320,Designer Saree 313,Fashion,Womens Clothing,UrbanMuse,3862.64,6164.63,2023-01-15
+PROD0321,Nova Max 859,Electronics,Smartphones,NovaTech,17645.7,22625.55,2025-03-15
+PROD0322,Travel Duffel 718,Fashion,Bags,StyleBag,5510.27,8593.34,2024-08-01
+PROD0323,Training Tracksuit 489,Sports & Fitness,Sportswear,SportX,2142.63,3064.38,2023-01-12
+PROD0324,SoundWave X 625,Electronics,Audio,PulseSound,17520.54,26660.14,2025-07-19
+PROD0325,Acrylic Paint Set 479,Books & Stationery,Art & Craft,ColorCraft,934.75,1667.67,2025-01-01
+PROD0326,ProBook 14 367,Electronics,Laptops,ByteCore,54607.98,79798.04,2025-08-25
+PROD0327,Decorative Lamp 300,Home & Kitchen,Home Decor,DecorNest,2230.57,3499.69,2023-02-06
+PROD0328,Sports Jacket 770,Sports & Fitness,Sportswear,MovePro,3570.67,5689.05,2023-03-05
+PROD0329,Canvas Painting Set 272,Books & Stationery,Art & Craft,ArtNest,2337.19,3703.95,2024-06-17
+PROD0330,Executive Diary 655,Books & Stationery,Office Supplies,PaperPlus,1144.81,1486.45,2023-12-02
+PROD0331,Cotton Casual Shirt 149,Fashion,Mens Clothing,UrbanEdge,2540.4,3939.52,2023-03-19
+PROD0332,Training Jersey 254,Sports & Fitness,Sportswear,ActiveWear,366.66,550.28,2022-12-18
+PROD0333,Trekking Pole Set 753,Sports & Fitness,Outdoor,TrailPro,8533.23,12334.83,2024-06-12
+PROD0334,FastCharge 65W 106,Electronics,Accessories,NovaTech,3521.14,5462.46,2025-09-30
+PROD0335,Pulse Pro 117,Electronics,Smartphones,Zenith,33851.45,47644.04,2023-02-23
+PROD0336,Laptop Backpack 198,Fashion,Bags,StyleBag,3953.67,6530.43,2025-09-24
+PROD0337,SoundWave X 914,Electronics,Audio,PulseSound,8145.61,12811.55,2023-09-29
+PROD0338,Office Tote 349,Fashion,Bags,ModeCarry,7155.76,11887.68,2023-02-14
+PROD0339,Air Fryer 515,Home & Kitchen,Appliances,HomeCraft,7050.66,10412.7,2022-01-27
+PROD0340,Ab Roller 275,Sports & Fitness,Fitness Equipment,PowerCore,1572.51,2112.38,2024-03-27
+PROD0341,Wooden Bookshelf 143,Home & Kitchen,Furniture,UrbanHome,9579.9,12650.19,2025-03-25
+PROD0342,Modern Wall Clock 176,Home & Kitchen,Home Decor,DecorNest,4263.89,6938.96,2024-11-16
+PROD0343,Orbit X5 116,Electronics,Smartphones,NovaTech,53085.84,77495.5,2025-07-23
+PROD0344,Leather Handbag 266,Fashion,Bags,UrbanCarry,4752.53,6985.52,2024-10-18
+PROD0345,Canvas Painting Set 873,Books & Stationery,Art & Craft,ColorCraft,2735.35,3737.76,2024-12-22
+PROD0346,Data Science with Python 200,Books & Stationery,Books,LearnWell,916.32,1233.45,2024-05-22
+PROD0347,Outdoor Sleeping Bag 130,Sports & Fitness,Outdoor,WildGear,8602.01,11780.09,2022-09-24
+PROD0348,PowerBank Pro 464,Electronics,Accessories,NovaTech,3604.58,5664.47,2022-08-15
+PROD0349,ProBook 14 890,Electronics,Laptops,NovaTech,62847.44,85675.43,2022-12-15
+PROD0350,Pulse Pro 257,Electronics,Smartphones,Nexora,28992.7,39700.0,2022-03-16
+PROD0351,CoreBook X 469,Electronics,Laptops,NovaTech,21821.57,39589.58,2024-07-10
+PROD0352,Classic Loafers 879,Fashion,Footwear,SoleX,1862.65,3208.83,2023-05-25
+PROD0353,Designer Saree 670,Fashion,Womens Clothing,StyleCore,2672.2,4150.34,2024-02-17
+PROD0354,Orbit X5 667,Electronics,Smartphones,Nexora,14472.37,21049.18,2023-10-15
+PROD0355,Eau De Parfum 398,Beauty & Personal Care,Fragrance,AromaHouse,2627.76,3603.58,2022-07-19
+PROD0356,Training Jersey 489,Sports & Fitness,Sportswear,FitStyle,876.33,1432.26,2024-07-29
+PROD0357,Modern Study Table 164,Home & Kitchen,Furniture,CasaNova,6148.64,10022.71,2025-01-28
+PROD0358,Running Shoes 469,Fashion,Footwear,SoleX,1844.91,3040.81,2024-01-12
+PROD0359,Wall Art Set 209,Home & Kitchen,Home Decor,UrbanHome,890.35,1614.25,2025-01-28
+PROD0360,Office Tote 489,Fashion,Bags,TrendPack,6099.54,9746.88,2025-12-23
+PROD0361,SoundCore Max 708,Electronics,Audio,AudioMax,3355.51,5379.55,2022-12-06
+PROD0362,Casual Top 281,Fashion,Womens Clothing,StyleCore,5234.44,6773.28,2024-06-13
+PROD0363,Study Planner 900,Books & Stationery,School Supplies,LearnKit,433.97,681.82,2024-11-05
+PROD0364,FastCharge 65W 677,Electronics,Accessories,Voltix,1744.28,2238.06,2025-06-24
+PROD0365,Premium Pen Set 572,Books & Stationery,Office Supplies,OfficePro,849.57,1420.16,2024-04-08
+PROD0366,Camping Chair 789,Sports & Fitness,Outdoor,TrailPro,6600.6,9488.15,2024-09-25
+PROD0367,PowerBook X 257,Electronics,Laptops,Zenith,69031.43,94371.28,2025-04-11
+PROD0368,Induction Cooktop 590,Home & Kitchen,Appliances,EverHome,10216.53,15182.73,2025-10-02
+PROD0369,Leather Handbag 818,Fashion,Bags,UrbanCarry,7272.51,10798.27,2024-03-22
+PROD0370,Mixer Grinder 773,Home & Kitchen,Appliances,HomeCraft,10071.16,17120.31,2024-06-24
+PROD0371,Premium Polo 915,Fashion,Mens Clothing,ModeX,1346.29,2437.05,2025-08-26
+PROD0372,Sports Shoes 864,Fashion,Footwear,UrbanStep,3776.32,5524.82,2025-12-21
+PROD0373,Nourishing Conditioner 500,Beauty & Personal Care,Haircare,GlowCare,893.5,1265.05,2023-02-23
+PROD0374,Anti-Hairfall Shampoo 594,Beauty & Personal Care,Haircare,PureHair,284.39,440.46,2022-06-04
+PROD0375,Face Cleanser 245,Beauty & Personal Care,Skincare,GlowPure,759.65,1207.9,2023-01-23
+PROD0376,Casual Top 587,Fashion,Womens Clothing,StyleCore,877.02,1224.79,2022-09-02
+PROD0377,FastCharge 65W 407,Electronics,Accessories,Voltix,523.29,733.43,2022-06-10
+PROD0378,X12 Ultra 793,Electronics,Smartphones,Zenith,51182.6,67003.26,2022-01-13
+PROD0379,EdgeBook 14 263,Electronics,Laptops,ByteCore,38747.2,59789.07,2025-10-21
+PROD0380,Wall Art Set 744,Home & Kitchen,Home Decor,UrbanHome,1456.81,2089.18,2025-03-27
+PROD0381,Modern Wall Clock 855,Home & Kitchen,Home Decor,EverHome,3725.23,6256.84,2024-06-06
+PROD0382,Watercolor Set 821,Books & Stationery,Art & Craft,ArtNest,731.76,1191.76,2023-11-24
+PROD0383,Nova One 474,Electronics,Smartphones,Nexora,23712.37,36189.02,2022-07-20
+PROD0384,Studio Pro 754,Electronics,Audio,AudioMax,6670.1,10432.02,2022-04-06
+PROD0385,Premium Curtain Set 460,Home & Kitchen,Home Decor,CasaNova,5883.0,8501.52,2024-12-09
+PROD0386,Woody Oud Perfume 237,Beauty & Personal Care,Fragrance,AromaLux,1723.21,2848.89,2022-09-27
+PROD0387,Power BI Mastery 810,Books & Stationery,Books,KnowledgeHouse,363.19,568.06,2022-06-28
+PROD0388,Designer Saree 290,Fashion,Womens Clothing,StyleCore,2502.2,3714.69,2025-08-29
+PROD0389,Scalp Care Oil 395,Beauty & Personal Care,Haircare,SilkCare,325.29,522.68,2024-01-14
+PROD0390,Professional Sketch Kit 109,Books & Stationery,Art & Craft,ArtPro,1487.41,2500.35,2025-03-29
+PROD0391,Wireless Charger 801,Electronics,Accessories,NovaTech,3616.41,5069.74,2022-03-09
+PROD0392,Acrylic Paint Set 184,Books & Stationery,Art & Craft,ArtNest,2120.12,2892.18,2024-01-14
+PROD0393,Non-Stick Cookware Set 381,Home & Kitchen,Cookware,ChefPro,2045.35,3318.25,2023-05-23
+PROD0394,Training Gloves 623,Sports & Fitness,Sports Accessories,GameCore,805.71,1398.15,2023-04-14
+PROD0395,Writing Kit 551,Books & Stationery,School Supplies,EduMax,1097.46,1411.25,2025-10-28
+PROD0396,Yoga Mat Pro 995,Sports & Fitness,Fitness Equipment,FitMax,13060.01,19986.6,2025-08-15
+PROD0397,Walking Shoes 986,Fashion,Footwear,StepPro,7243.02,9943.81,2024-03-16
+PROD0398,PowerBook X 702,Electronics,Laptops,ByteCore,68836.26,92022.02,2023-06-25
+PROD0399,Training Gloves 242,Sports & Fitness,Sports Accessories,ActiveGear,5832.8,7913.04,2022-10-27
+PROD0400,Regular Fit Trousers 387,Fashion,Mens Clothing,TrendWear,1875.6,3185.86,2023-03-22
+PROD0401,Studio Pro 373,Electronics,Audio,PulseSound,19142.77,28643.32,2024-09-06
+PROD0402,Casual Linen Shirt 160,Fashion,Mens Clothing,StyleCore,3721.77,4966.19,2025-01-07
+PROD0403,Floral Dress 249,Fashion,Womens Clothing,UrbanMuse,3816.01,5152.93,2025-05-03
+PROD0404,Acrylic Paint Set 691,Books & Stationery,Art & Craft,ArtNest,2233.98,3217.15,2023-10-04
+PROD0405,FastCharge 65W 748,Electronics,Accessories,NovaTech,5820.28,8007.61,2023-07-30
+PROD0406,Travel Duffel 998,Fashion,Bags,TrendPack,3646.29,4744.32,2023-06-08
+PROD0407,SoundCore Max 195,Electronics,Audio,SonicBeat,14637.07,22331.56,2024-01-05
+PROD0408,Wooden Bookshelf 507,Home & Kitchen,Furniture,UrbanHome,7882.4,12148.86,2025-05-28
+PROD0409,Granite Fry Pan 430,Home & Kitchen,Cookware,EverHome,6325.45,10077.45,2024-06-28
+PROD0410,CoreBook X 798,Electronics,Laptops,NovaTech,55273.5,98602.86,2022-07-24
+PROD0411,Modern Wall Clock 978,Home & Kitchen,Home Decor,CasaNova,1200.25,1832.44,2025-08-27
+PROD0412,Travel Duffel 235,Fashion,Bags,StyleBag,6593.64,10644.7,2025-04-23
+PROD0413,Dining Chair Set 469,Home & Kitchen,Furniture,UrbanHome,8589.97,13516.35,2022-07-15
+PROD0414,Document Folder 740,Books & Stationery,Office Supplies,OfficePro,375.13,527.71,2022-02-27
+PROD0415,Training Jersey 193,Sports & Fitness,Sportswear,MovePro,2404.78,4370.34,2023-01-15
+PROD0416,PowerBank Pro 707,Electronics,Accessories,Nexora,1761.79,2494.05,2022-01-16
+PROD0417,Advanced Excel Guide 451,Books & Stationery,Books,InsightPress,1623.34,2088.5,2022-03-08
+PROD0418,Tennis Racket 172,Sports & Fitness,Sports Accessories,ActiveGear,1438.22,2520.78,2023-04-14
+PROD0419,Orbit X5 476,Electronics,Smartphones,Nexora,42024.55,72264.28,2023-03-09
+PROD0420,Anti-Hairfall Shampoo 643,Beauty & Personal Care,Haircare,SilkCare,1032.5,1495.57,2024-05-30
+PROD0421,CoreBook X 839,Electronics,Laptops,NovaTech,35509.35,49174.99,2023-11-04
+PROD0422,Travel Backpack 188,Fashion,Bags,ModeCarry,6294.09,10810.82,2025-08-10
+PROD0423,Orbit X5 539,Electronics,Smartphones,Orbit,20633.38,35442.74,2023-04-18
+PROD0424,BassMax 500 666,Electronics,Audio,SonicBeat,13335.59,18628.47,2023-08-16
+PROD0425,Woody Oud Perfume 996,Beauty & Personal Care,Fragrance,AromaLux,1848.25,2762.37,2025-12-13
+PROD0426,CoreBook X 761,Electronics,Laptops,NovaTech,26411.03,34911.22,2022-04-10
+PROD0427,Designer Saree 215,Fashion,Womens Clothing,StyleCore,1493.1,2142.92,2022-08-19
+PROD0428,Electric Kettle 424,Home & Kitchen,Appliances,HomeCraft,3441.94,4601.6,2025-01-28
+PROD0429,Office Tote 799,Fashion,Bags,TrendPack,1637.18,2486.86,2024-08-07
+PROD0430,Regular Fit Trousers 169,Fashion,Mens Clothing,UrbanEdge,337.03,562.07,2022-12-14
+PROD0431,Exercise Bench 393,Sports & Fitness,Fitness Equipment,ActiveGear,8486.57,12757.13,2024-05-30
+PROD0432,LED Table Lamp 511,Home & Kitchen,Home Decor,EverHome,740.45,1099.55,2022-03-26
+PROD0433,Premium Kurti 417,Fashion,Womens Clothing,TrendWear,842.37,1105.74,2025-07-02
+PROD0434,FlexBook Pro 700,Electronics,Laptops,Zenith,64613.04,87086.48,2022-02-12
+PROD0435,OTG Oven 547,Home & Kitchen,Appliances,NovaHome,13891.42,18654.02,2022-08-08
+PROD0436,X12 Ultra 544,Electronics,Smartphones,NovaTech,15570.67,22539.13,2025-10-25
+PROD0437,Cotton Casual Shirt 859,Fashion,Mens Clothing,TrendWear,2043.51,3461.24,2025-02-19
+PROD0438,OTG Oven 111,Home & Kitchen,Appliances,KitchenPro,4115.24,5350.07,2025-09-20
+PROD0439,Classic Eau De Toilette 229,Beauty & Personal Care,Fragrance,ScentAura,4597.98,6123.32,2023-07-07
+PROD0440,Orbit X5 926,Electronics,Smartphones,Nexora,28767.96,42906.1,2022-06-15
+PROD0441,Camping Chair 566,Sports & Fitness,Outdoor,TrailPro,5449.28,9683.29,2022-07-31
+PROD0442,UltraBook 15 361,Electronics,Laptops,Zenith,75265.61,99599.61,2025-04-24
+PROD0443,Cotton Casual Shirt 621,Fashion,Mens Clothing,StyleCore,382.39,511.56,2022-06-28
+PROD0444,Air Fryer 583,Home & Kitchen,Appliances,KitchenPro,7657.23,10053.45,2022-11-13
+PROD0445,Sports Jacket 922,Sports & Fitness,Sportswear,ActiveWear,3981.18,5526.71,2025-02-13
+PROD0446,Premium Curtain Set 354,Home & Kitchen,Home Decor,UrbanHome,3104.34,4337.69,2025-09-03
+PROD0447,Studio Pro 481,Electronics,Audio,SonicBeat,3455.9,4902.93,2023-12-18
+PROD0448,Mixer Grinder 923,Home & Kitchen,Appliances,KitchenPro,7635.26,13620.69,2023-06-02
+PROD0449,Canvas Painting Set 986,Books & Stationery,Art & Craft,ArtPro,1130.76,1519.19,2025-08-26
+PROD0450,Study Planner 567,Books & Stationery,School Supplies,EduMax,71.02,119.13,2023-09-04
+PROD0451,Storage Cabinet 477,Home & Kitchen,Furniture,HomeCraft,18478.4,27851.02,2025-09-04
+PROD0452,Hair Repair Serum 106,Beauty & Personal Care,Haircare,SilkCare,1302.37,2344.51,2023-07-08
+PROD0453,SoundWave X 101,Electronics,Audio,SonicBeat,14722.91,23129.48,2024-04-01
+PROD0454,BassMax 500 642,Electronics,Audio,SonicBeat,19085.61,29518.8,2025-01-03
+PROD0455,Advanced Excel Guide 386,Books & Stationery,Books,KnowledgeHouse,349.95,459.31,2024-07-13
+PROD0456,Wall Art Set 865,Home & Kitchen,Home Decor,DecorNest,642.65,1123.55,2023-09-01
+PROD0457,Premium Notebook 706,Books & Stationery,Office Supplies,PaperPlus,581.76,894.95,2022-10-23
+PROD0458,Nourishing Conditioner 367,Beauty & Personal Care,Haircare,SilkCare,1645.84,2157.1,2023-05-29
+PROD0459,Type-C Hub 563,Electronics,Accessories,Voltix,1666.35,2937.97,2024-06-23
+PROD0460,Sports Jacket 211,Sports & Fitness,Sportswear,FitStyle,796.34,1354.76,2023-06-09
+PROD0461,Face Wash 223,Beauty & Personal Care,Personal Care,DailyFresh,2553.61,3308.36,2024-09-02
+PROD0462,CoreBook X 574,Electronics,Laptops,NovaTech,31103.1,53850.71,2024-11-18
+PROD0463,Training Jersey 813,Sports & Fitness,Sportswear,SportX,2288.81,3818.16,2025-07-28
+PROD0464,Camping Tent 828,Sports & Fitness,Outdoor,AdventureX,3297.93,5219.72,2024-01-03
+PROD0465,Pulse Pro 939,Electronics,Smartphones,Zenith,44234.27,79393.98,2022-01-04
+PROD0466,Office Tote 866,Fashion,Bags,ModeCarry,3903.24,6826.39,2024-05-12
+PROD0467,Air Fryer 112,Home & Kitchen,Appliances,KitchenPro,2151.82,2949.23,2023-10-31
+PROD0468,UltraBook 15 943,Electronics,Laptops,ByteCore,46754.87,66052.36,2025-06-06
+PROD0469,Air Fryer 122,Home & Kitchen,Appliances,NovaHome,14847.34,24933.29,2022-05-03
+PROD0470,Watercolor Set 967,Books & Stationery,Art & Craft,CreativeKit,2612.98,4172.38,2025-12-04
+PROD0471,Vitamin C Serum 272,Beauty & Personal Care,Skincare,PureGlow,1813.34,2791.36,2024-06-10
+PROD0472,Laptop Backpack 491,Fashion,Bags,ModeCarry,4928.47,8356.95,2024-08-04
+PROD0473,Nourishing Conditioner 386,Beauty & Personal Care,Haircare,SilkCare,716.11,1225.83,2022-12-06
+PROD0474,FlexBook Pro 521,Electronics,Laptops,Zenith,72256.43,109450.07,2022-04-17
+PROD0475,Casual Linen Shirt 240,Fashion,Mens Clothing,TrendWear,1665.37,2386.56,2023-02-10
+PROD0476,FlexBook Pro 900,Electronics,Laptops,Nexora,62205.06,94203.36,2025-01-01
+PROD0477,Office Tote 614,Fashion,Bags,TrendPack,2570.29,4198.45,2023-07-15
+PROD0478,Regular Fit Trousers 324,Fashion,Mens Clothing,TrendWear,465.35,631.87,2024-05-08
+PROD0479,Pulse ANC 642,Electronics,Audio,SonicBeat,7997.51,11686.84,2023-04-09
+PROD0480,ProBook 14 353,Electronics,Laptops,ByteCore,54477.82,89117.8,2022-10-21
+PROD0481,Zenith S1 463,Electronics,Smartphones,NovaTech,58967.51,75788.39,2023-02-07
+PROD0482,UltraBook 15 706,Electronics,Laptops,ByteCore,42192.86,58620.39,2024-12-16
+PROD0483,SoundCore Max 817,Electronics,Audio,SonicBeat,7842.05,11522.94,2023-05-24
+PROD0484,Stainless Steel Set 655,Home & Kitchen,Cookware,HomeCraft,2824.45,4261.39,2023-09-09
+PROD0485,Slim Fit Jeans 716,Fashion,Mens Clothing,UrbanEdge,996.32,1484.64,2023-08-26
+PROD0486,Nova Max 925,Electronics,Smartphones,Zenith,16787.05,23481.82,2022-12-10
+PROD0487,Running Shoes 251,Fashion,Footwear,StepPro,4684.08,6155.47,2022-05-12
+PROD0488,Data Science with Python 482,Books & Stationery,Books,LearnWell,1288.85,1835.21,2022-04-23
+PROD0489,Power BI Mastery 430,Books & Stationery,Books,LearnWell,326.54,557.02,2022-12-13
+PROD0490,Travel Duffel 424,Fashion,Bags,ModeCarry,1934.6,2503.33,2025-12-22
+PROD0491,SoundCore Max 703,Electronics,Audio,Nexora Audio,15742.21,24711.95,2024-04-22
+PROD0492,Premium Body Mist 846,Beauty & Personal Care,Fragrance,ScentAura,365.32,513.48,2024-05-05
+PROD0493,PowerBank Pro 716,Electronics,Accessories,Nexora,2492.7,3386.7,2023-07-31
+PROD0494,FlexBook Pro 244,Electronics,Laptops,Nexora,33963.08,59805.16,2022-03-16
+PROD0495,BassMax 500 751,Electronics,Audio,PulseSound,15247.91,26731.63,2025-10-06
+PROD0496,AirBeat Pro 371,Electronics,Audio,AudioMax,5303.7,7476.0,2022-11-14
+PROD0497,Eau De Parfum 837,Beauty & Personal Care,Fragrance,EssencePro,325.52,509.61,2023-04-06
+PROD0498,Wireless Charger 604,Electronics,Accessories,TechGear,5584.44,8853.18,2025-10-14
+PROD0499,Wireless Charger 907,Electronics,Accessories,Nexora,6074.5,8681.29,2022-10-13
+PROD0500,Designer Saree 175,Fashion,Womens Clothing,UrbanMuse,3187.09,5714.85,2022-10-23
