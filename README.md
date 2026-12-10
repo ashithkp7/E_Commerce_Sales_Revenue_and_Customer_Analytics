@@ -1,4 +1,4 @@
-# Project\_Nexora\_Analytics
+﻿# Project_Nexora_Analytics
 
 End-to-end E-commerce Data Analytics Project using SQL, Python, MySQL and Power BI.
 
@@ -6,15 +6,15 @@ End-to-end E-commerce Data Analytics Project using SQL, Python, MySQL and Power 
 
 
 
-!\[Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-!\[MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-!\[Power BI](https://img.shields.io/badge/Power\_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
 
 
-\## Project Overview
+## Project Overview
 
 
 
@@ -30,153 +30,136 @@ Nexora is a fictional e-commerce company, and all datasets are synthetically gen
 
 
 
-\## Business Objectives
+## Business Objectives
 
 
 
-\- Evaluate sales, revenue and profitability.
+- Evaluate sales, revenue and profitability.
 
-\- Understand customer purchasing behavior.
+- Understand customer purchasing behavior.
 
-\- Identify high-value customers using RFM analysis.
+- Identify high-value customers using RFM analysis.
 
-\- Analyze customer retention and lifetime value.
+- Analyze customer retention and lifetime value.
 
-\- Evaluate product and category performance.
+- Evaluate product and category performance.
 
-\- Measure the impact of discounts on profitability.
+- Measure the impact of discounts on profitability.
 
-\- Identify product return patterns and refund behavior.
+- Identify product return patterns and refund behavior.
 
-\- Support data-driven business decision-making.
-
-
-
-\## Dataset Overview
+- Support data-driven business decision-making.
 
 
 
-\*\*Analysis Period:\*\* 2023–2025
+## Dataset Overview
+
+
+
+**Analysis Period:** 2023-2025
 
 
 
 | Dataset | Records |
-
 |---|---:|
-
 | Customers | 25,000 |
-
 | Orders | 120,000 |
-
 | Order Items | 225,214 |
-
 | Products | 500 |
-
 | Payments | 110,433 |
-
 | Returns | 11,229 |
-
 | Reviews | 38,651 |
-
-| \*\*Total Records\*\* | \*\*531,027\*\* |
-
+| **Total Records** | **531,027** |
 
 
-\## Technology Stack
+
+## Technology Stack
 
 
 
 | Technology | Application |
-
 |---|---|
-
 | Python | Data generation, processing and analysis |
-
 | Pandas | Data manipulation and aggregation |
-
 | NumPy | Numerical analysis |
-
 | Faker | Synthetic data generation |
-
 | MySQL | Database management and business analytics |
-
 | Power BI | Interactive dashboard development |
-
 | Git and GitHub | Version control and documentation |
 
 
 
-\## Project Workflow
+## Project Workflow
 
 
 
-1\. Synthetic Data Generation
+1. Synthetic Data Generation
 
-2\. Data Cleaning and Validation
+2. Data Cleaning and Validation
 
-3\. Relational Database Development
+3. Relational Database Development
 
-4\. Python and SQL Analytics
+4. Python and SQL Analytics
 
-5\. Analytical Data Export
+5. Analytical Data Export
 
-6\. Power BI Dashboard Development
+6. Power BI Dashboard Development
 
-7\. Business Insights and Recommendations
-
-
-
-\## Python Analytics
+7. Business Insights and Recommendations
 
 
 
-\- Exploratory Data Analysis
-
-\- Customer Behavior Analysis
-
-\- RFM Customer Segmentation
-
-\- Cohort and Retention Analysis
-
-\- Product and Category Analysis
-
-\- Discount and Profitability Analysis
-
-\- Returns and Refund Analysis
-
-\- Advanced Business Analytics
-
-\- Power BI Data Preparation
+## Python Analytics
 
 
 
-\## SQL Analytics
+- Exploratory Data Analysis
+
+- Customer Behavior Analysis
+
+- RFM Customer Segmentation
+
+- Cohort and Retention Analysis
+
+- Product and Category Analysis
+
+- Discount and Profitability Analysis
+
+- Returns and Refund Analysis
+
+- Advanced Business Analytics
+
+- Power BI Data Preparation
 
 
 
-\- Executive KPIs
-
-\- Monthly Revenue Trends
-
-\- Customer Analytics
-
-\- RFM Segmentation
-
-\- Product and Category Performance
-
-\- Discount Analysis
-
-\- Returns Analysis
-
-\- Retention and Cohort Analysis
-
-\- Geographic and Acquisition Analysis
-
-\- Advanced SQL Analytics
+## SQL Analytics
 
 
 
-\## Power BI Dashboard
+- Executive KPIs
+
+- Monthly Revenue Trends
+
+- Customer Analytics
+
+- RFM Segmentation
+
+- Product and Category Performance
+
+- Discount Analysis
+
+- Returns Analysis
+
+- Retention and Cohort Analysis
+
+- Geographic and Acquisition Analysis
+
+- Advanced SQL Analytics
+
+
+
+## Power BI Dashboard
 
 
 
@@ -184,7 +167,7 @@ The project features a custom-designed, five-page interactive Power BI dashboard
 
 
 
-\### 01. Executive Overview
+### 01. Executive Overview
 
 
 
@@ -192,11 +175,11 @@ A consolidated view of overall business performance and key performance indicato
 
 
 
-!\[Executive Overview](screenshots/01\_overview.png)
+![Executive Overview](screenshots/01_overview.png)
 
 
 
-\### 02. Customer Analytics
+### 02. Customer Analytics
 
 
 
@@ -204,11 +187,11 @@ Customer purchasing behavior, segmentation, retention and customer value analysi
 
 
 
-!\[Customer Analytics](screenshots/02\_customers.png)
+![Customer Analytics](screenshots/02_customers.png)
 
 
 
-\### 03. Products and Categories
+### 03. Products and Categories
 
 
 
@@ -216,11 +199,11 @@ Product performance, category contribution and profitability analysis.
 
 
 
-!\[Products and Categories](screenshots/03\_products\_categories.png)
+![Products and Categories](screenshots/03_products_categories.png)
 
 
 
-\### 04. Sales and Revenue
+### 04. Sales and Revenue
 
 
 
@@ -228,11 +211,11 @@ Revenue trends, sales performance and discount effectiveness.
 
 
 
-!\[Sales and Revenue](screenshots/04\_sales\_revenue.png)
+![Sales and Revenue](screenshots/04_sales_revenue.png)
 
 
 
-\### 05. Returns Analytics
+### 05. Returns Analytics
 
 
 
@@ -240,15 +223,15 @@ Product returns, refund behavior and return-related business performance.
 
 
 
-!\[Returns Analytics](screenshots/05\_returns.png)
+![Returns Analytics](screenshots/05_returns.png)
 
 
 
-\### Download Interactive Dashboard
+### Download Interactive Dashboard
 
 
 
-\[Download Power BI Dashboard (.pbix)](https://github.com/ashithkp7/Project\_Nexora\_Analytics/raw/main/power\_bi/Nexora\_Analytics\_Dashboard.pbix)
+[Download Power BI Dashboard (.pbix)](https://github.com/ashithkp7/Project_Nexora_Analytics/raw/main/power_bi/Nexora_Analytics_Dashboard.pbix)
 
 
 
@@ -256,29 +239,22 @@ Microsoft Power BI Desktop is required to open the downloaded dashboard.
 
 
 
-\## Repository Structure
+## Repository Structure
 
 
 
 | Folder | Description |
-
 |---|---|
-
 | data | Raw datasets and analytical outputs |
-
 | python | Data generation and analytical scripts |
-
 | sql | Database schema and SQL analytical queries |
-
-| power\_bi | Final interactive Power BI dashboard |
-
+| power_bi | Final interactive Power BI dashboard |
 | screenshots | Dashboard previews |
-
 | requirements.txt | Python dependencies |
 
 
 
-\## Getting Started
+## Getting Started
 
 
 
@@ -288,9 +264,9 @@ Clone the repository:
 
 ```bash
 
-git clone https://github.com/ashithkp7/Project\_Nexora\_Analytics.git
+git clone https://github.com/ashithkp7/Project_Nexora_Analytics.git
 
-cd Project\_Nexora\_Analytics
+cd Project_Nexora_Analytics
 
 ```
 
@@ -308,59 +284,59 @@ pip install -r requirements.txt
 
 
 
-\### Database and Dashboard Setup
+### Database and Dashboard Setup
 
 
 
-\- Create the MySQL database using the provided database schema.
+- Create the MySQL database using the provided database schema.
 
-\- Import the raw CSV datasets into the corresponding tables.
+- Import the raw CSV datasets into the corresponding tables.
 
-\- Configure your local database connection.
+- Configure your local database connection.
 
-\- Execute the Python and SQL analytical scripts as required.
+- Execute the Python and SQL analytical scripts as required.
 
-\- Open the PBIX file using Power BI Desktop.
+- Open the PBIX file using Power BI Desktop.
 
-\- Update local data source paths if a dashboard refresh is required.
-
-
-
-\## Skills Demonstrated
+- Update local data source paths if a dashboard refresh is required.
 
 
 
-\- Data Generation and Validation
-
-\- Data Cleaning and Transformation
-
-\- Exploratory Data Analysis
-
-\- Relational Database Management
-
-\- SQL Business Analytics
-
-\- Customer Segmentation
-
-\- Cohort and Retention Analysis
-
-\- Revenue and Profitability Analysis
-
-\- Business Intelligence
-
-\- Dashboard Development
-
-\- Data Storytelling
-
-\- Business Problem Solving
+## Skills Demonstrated
 
 
 
-\## Author
+- Data Generation and Validation
+
+- Data Cleaning and Transformation
+
+- Exploratory Data Analysis
+
+- Relational Database Management
+
+- SQL Business Analytics
+
+- Customer Segmentation
+
+- Cohort and Retention Analysis
+
+- Revenue and Profitability Analysis
+
+- Business Intelligence
+
+- Dashboard Development
+
+- Data Storytelling
+
+- Business Problem Solving
 
 
 
-\*\*Ashith KP\*\*
+## Author
+
+
+
+**Ashith KP**
 
 
 
@@ -368,13 +344,16 @@ M.Sc. Data Science and Analytics
 
 
 
-GitHub: \[ashithkp7](https://github.com/ashithkp7)
+GitHub: [ashithkp7](https://github.com/ashithkp7)
 
 
 
-\---
+---
 
 
 
-\*\*Nexora Analytics | Independent Data Analytics Portfolio Project\*\*
+**Nexora Analytics | Independent Data Analytics Portfolio Project**
+
+
+
 
