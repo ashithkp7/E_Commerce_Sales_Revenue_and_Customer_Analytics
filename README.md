@@ -1,4 +1,4 @@
-﻿# Project_Nexora_Analytics
+﻿# E-Commerce Sales, Revenue and Customer Analytics
 
 End-to-end E-commerce Data Analytics Project using SQL, Python, MySQL and Power BI.
 
