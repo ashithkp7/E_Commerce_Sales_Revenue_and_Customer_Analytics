@@ -332,6 +332,13 @@ pip install -r requirements.txt
 
 
 
+
+## Project Report
+
+The detailed technical report documents the complete analytical workflow, including synthetic data generation, SQL analysis, Python analysis, Power BI visualization, business insights and recommendations.
+
+[View Full Project Report (PDF)](report/E-Commerce%20Sales%2C%20Revenue%20and%20Customer%20Analytics%20Nexora.pdf)
+
 ## Author
 
 
@@ -353,6 +360,7 @@ GitHub: [ashithkp7](https://github.com/ashithkp7)
 
 
 **Nexora Analytics | Independent Data Analytics Portfolio Project**
+
 
 
 
